@@ -1,0 +1,28 @@
+# build output and packages
+build*/
+dist/
+tmp/
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.log
+__pycache__/
+# game binaries, captures, analysis output, backups, cover art
+backups/
+captures/
+ghidra/
+images/discord/
+# NVIDIA SDK files (the DLSS library ships in the release zip only)
+third_party/ngx/
+# internal development notes, developer installs and test runners
+HANDOVER.md
+PLAN.md
+FIX_CHANGES.md
+vrmod.json
+/install/launch.ini
+tools/*
+!tools/make_package.py
+!tools/Build-Osr.ps1

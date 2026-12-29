@@ -1,0 +1,8 @@
+LIBRARY dinput8
+EXPORTS
+  DirectInput8Create=vrp_stub0 @1
+  DllCanUnloadNow=vrp_stub1 @2
+  DllGetClassObject=vrp_stub2 @3
+  DllRegisterServer=vrp_stub3 @4
+  DllUnregisterServer=vrp_stub4 @5
+  GetdfDIJoystick=vrp_stub5 @6

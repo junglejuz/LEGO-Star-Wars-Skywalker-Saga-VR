@@ -1,0 +1,25 @@
+LIBRARY d3d9
+EXPORTS
+  ord16=vrp_stub0 @16 NONAME
+  ord17=vrp_stub1 @17 NONAME
+  ord18=vrp_stub2 @18 NONAME
+  ord19=vrp_stub3 @19 NONAME
+  Direct3DCreate9On12=vrp_stub4 @20
+  Direct3DCreate9On12Ex=vrp_stub5 @21
+  ord22=vrp_stub6 @22 NONAME
+  ord23=vrp_stub7 @23 NONAME
+  Direct3DShaderValidatorCreate9=vrp_stub8 @24
+  PSGPError=vrp_stub9 @25
+  PSGPSampleTexture=vrp_stub10 @26
+  D3DPERF_BeginEvent=vrp_stub11 @27
+  D3DPERF_EndEvent=vrp_stub12 @28
+  D3DPERF_GetStatus=vrp_stub13 @29
+  D3DPERF_QueryRepeatFrame=vrp_stub14 @30
+  D3DPERF_SetMarker=vrp_stub15 @31
+  D3DPERF_SetOptions=vrp_stub16 @32
+  D3DPERF_SetRegion=vrp_stub17 @33
+  DebugSetLevel=vrp_stub18 @34
+  DebugSetMute=vrp_stub19 @35
+  Direct3D9EnableMaximizedWindowedModeShim=vrp_stub20 @36
+  Direct3DCreate9=vrp_stub21 @37
+  Direct3DCreate9Ex=vrp_stub22 @38

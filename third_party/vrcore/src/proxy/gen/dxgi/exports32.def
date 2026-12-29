@@ -1,0 +1,22 @@
+LIBRARY dxgi
+EXPORTS
+  ApplyCompatResolutionQuirking=vrp_stub0 @1
+  CompatString=vrp_stub1 @2
+  CompatValue=vrp_stub2 @3
+  DXGIDumpJournal=vrp_stub3 @4
+  PIXBeginCapture=vrp_stub4 @5
+  PIXEndCapture=vrp_stub5 @6
+  PIXGetCaptureState=vrp_stub6 @7
+  SetAppCompatStringPointer=vrp_stub7 @8
+  UpdateHMDEmulationStatus=vrp_stub8 @9
+  CreateDXGIFactory1=vrp_stub9 @10
+  CreateDXGIFactory2=vrp_stub10 @11
+  CreateDXGIFactory=vrp_stub11 @12
+  DXGID3D10CreateDevice=vrp_stub12 @13
+  DXGID3D10CreateLayeredDevice=vrp_stub13 @14
+  DXGID3D10GetLayeredDeviceSize=vrp_stub14 @15
+  DXGID3D10RegisterLayers=vrp_stub15 @16
+  DXGIDeclareAdapterRemovalSupport=vrp_stub16 @17
+  DXGIDisableVBlankVirtualization=vrp_stub17 @18
+  DXGIGetDebugInterface1=vrp_stub18 @19
+  DXGIReportAdapterConfiguration=vrp_stub19 @20

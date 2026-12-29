@@ -1,0 +1,19 @@
+LIBRARY version
+EXPORTS
+  GetFileVersionInfoA=vrp_stub0 @1
+  GetFileVersionInfoByHandle=vrp_stub1 @2
+  GetFileVersionInfoExA=vrp_stub2 @3
+  GetFileVersionInfoExW=vrp_stub3 @4
+  GetFileVersionInfoSizeA=vrp_stub4 @5
+  GetFileVersionInfoSizeExA=vrp_stub5 @6
+  GetFileVersionInfoSizeExW=vrp_stub6 @7
+  GetFileVersionInfoSizeW=vrp_stub7 @8
+  GetFileVersionInfoW=vrp_stub8 @9
+  VerFindFileA=vrp_stub9 @10
+  VerFindFileW=vrp_stub10 @11
+  VerInstallFileA=vrp_stub11 @12
+  VerInstallFileW=vrp_stub12 @13
+  VerLanguageNameA=vrp_stub13 @14
+  VerLanguageNameW=vrp_stub14 @15
+  VerQueryValueA=vrp_stub15 @16
+  VerQueryValueW=vrp_stub16 @17
