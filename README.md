@@ -64,7 +64,20 @@ Starting the game from Steam as usual plays it flat, without the mod.
 | It runs too slowly | **Picture** > **Rendering resolution**: Balanced or Performance. Or try **View** > **3D method** > Stereo Rebuild. |
 | The camera moves too much for you | **Camera** > **Keep the view level**: on. |
 | The view is off to one side | **Camera** > **Re-centre the view**, or your headset's own recentre. |
-| Anything else | Open an issue and attach `legoswvr\legoswvr.log` from the game folder. |
+| Anything else | See *Reporting a problem* below. |
+
+## Reporting a problem
+
+The mod writes a log every time you play in VR. Only the last two runs are kept, so copy the files **before you start the game again**.
+
+1. Open the game folder: in Steam, right-click the game > *Manage* > *Browse local files*.
+2. Go into the `legoswvr` folder and take `legoswvr.log` (the latest run) and `legoswvr.prev.log` (the run before it).
+3. If something looks wrong, open the VR panel and choose **Help** > **Snapshot in 3 seconds**, close the panel and look at the problem. The pictures are saved in the newest folder in `legoswvr\captures`.
+4. [Open an issue](../../issues/new), say what you saw and where in the game, and attach the logs and pictures. Zip the pictures first.
+
+If the game crashed, there is also a file in `legoswvr\crash`. It is large and holds part of the game's memory, so don't post it publicly. Mention in the issue that you have one.
+
+No log at all means the mod did not run: start the game with **LEGO Star Wars VR.bat**, not from Steam.
 
 ## Remove
 
