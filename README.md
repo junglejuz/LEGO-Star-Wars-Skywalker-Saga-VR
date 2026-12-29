@@ -18,7 +18,7 @@ A PC VR mod for **LEGO Star Wars: The Skywalker Saga**. You play the game in thi
 - **Your flat game stays as it is.** VR uses its own copy of the graphics settings. Your saved games are the normal ones.
 
 ![Left and right eye](images/stereo-pair.jpg)
-*Left and right eye, from the headset.*
+*Left and right eye, in one of the title screen scenes.*
 
 ## What you need
 
